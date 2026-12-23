@@ -36,6 +36,7 @@ jobs:
           scan-type: fs
           scanners: vuln,misconfig
           severity: HIGH,CRITICAL
+          limit-severities-for-sarif: true
           format: sarif
           output: trivy.sarif
           exit-code: "0"        # report first, enforce later (see docs/triage.md)
