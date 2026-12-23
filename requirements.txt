@@ -1,0 +1,4 @@
+# INTENTIONAL demo finding: this older Flask release may be flagged by dependency scanners.
+# Bump it when you want a clean run.
+flask==2.2.2
+werkzeug==2.2.3
